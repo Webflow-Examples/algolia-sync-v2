@@ -13,6 +13,8 @@ export async function POST({ params, request, locals }) {
     const WEBHOOK_PUBLISH_SECRET = locals.runtime.env.WEBHOOK_PUBLISH_SECRET || process.env.WEBHOOK_PUBLISH_SECRET;
     const WEBHOOK_UNPUBLISH_SECRET = locals.runtime.env.WEBHOOK_UNPUBLISH_SECRET || process.env.WEBHOOK_UNPUBLISH_SECRET;
 
+    console.log('um just checking to see if im working');
+    
     const body = await request.json();
 
     let wh_secret;
