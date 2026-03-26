@@ -1,6 +1,7 @@
 {
   "cloud": {
-    "framework": "astro"
+    "framework": "astro",
+    "project_id": "626bd112-53ca-4008-9e4c-a045e9e527b1"
   },
   "devlink": {
     "rootDir": "./devlink",
