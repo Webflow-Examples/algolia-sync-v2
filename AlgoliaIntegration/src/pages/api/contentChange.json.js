@@ -14,8 +14,9 @@ export async function POST({ params, request, locals }) {
     const WEBHOOK_UNPUBLISH_SECRET = locals.runtime.env.WEBHOOK_UNPUBLISH_SECRET || process.env.WEBHOOK_UNPUBLISH_SECRET;
 
     console.log('um just checking to see if im working');
-    
+
     const body = await request.json();
+    console.log('body', body);
 
     let wh_secret;
     let algoliaAction;
